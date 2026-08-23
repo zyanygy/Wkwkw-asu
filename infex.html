@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang=id>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  </head>
+  <body>
+  
+    <input type="text" style= "width: 300px"
+    "height: 450px" id="hall"    placeholder="ketik...">
+    <button onclick="tombol()">klik gus</button>
+     <div style="text-align: center; margin-top: 20px;">
+    <h1 id="gokil"></h1>
+  </div>
+ 
+       
+     
+       
+   
+   <script>
+        function tombol() {
+          
+         const masuk = document.getElementById("hall").value;
+         
+          const tatung = '<img src="./ricardo.gif" height= "300" width= "350" alt="fotoe agus">';
+
+          document.getElementById("gokil").innerHTML = tatung;
+        }
+            
+   </script> 
+ </body>
+</html>
